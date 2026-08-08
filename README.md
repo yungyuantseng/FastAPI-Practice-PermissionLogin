@@ -23,3 +23,9 @@ Don't let the object create what it needs.
 
 Instead:
 Give the object what it needs.
+
+# Dev use command
+uv run fastapi dev app/main.py
+
+uv run uvicorn app.main:app --reload --port 8001
+# 
